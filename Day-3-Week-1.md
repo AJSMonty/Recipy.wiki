@@ -26,6 +26,8 @@ Resources
 https://www.digitalocean.com/community/tutorials/getting-started-with-the-mern-stack#testing-api
 - scrapping data 
 https://www.digitalocean.com/community/tutorials/how-to-scrape-a-website-using-node-js-and-puppeteer#step-4-%E2%80%94-scraping-data-from-multiple-pages
+- recipe scraper
+https://www.npmjs.com/package/recipe-scraper
 
 Over-runs
 
